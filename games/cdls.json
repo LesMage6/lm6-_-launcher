@@ -16,7 +16,7 @@
     {
       "id": "bacterie",
       "name": "Premières Bactéries",
-      "type": "upgrade",
+      "type": "creature",
       "category": "Cellule",
       "description": "La base de la vie.",
       "icon": "🧬",
