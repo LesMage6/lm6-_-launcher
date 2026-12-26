@@ -29,21 +29,21 @@
       "lore": "Les premiers microbes arrivent."
     },
     {
-      "id": "photosynthesis",
-      "name": "Photosynthèse",
+      "id": "lignéesAnaérobies",
+      "name": "lignées anaérobies",
       "type": "upgrade",
       "category": "Cellule",
-      "description": "La lumière est convertie en énergie.",
+      "description": "",
       "icon": "☀️",
       "x": 350,
       "y": 155,
       "requires": [
-        "membrane"
+        "bacterie"
       ],
       "cost": 45,
       "effect": {
         "target": "creature",
-        "creatureId": "algae",
+        "creatureId": "bacterie",
         "value": 25
       },
       "lore": "La lumière nourrit désormais la vie."
@@ -58,7 +58,7 @@
       "x": 350,
       "y": 425,
       "requires": [
-        "membrane"
+        "cellule"
       ],
       "cost": 55,
       "effect": {
@@ -68,7 +68,7 @@
       "lore": "La coopération ouvre de nouvelles possibilités."
     },
     {
-      "id": "algae",
+      "id": "lignéesAnaérobies",
       "name": "Algue primitive",
       "type": "creature",
       "category": "Créatures",
