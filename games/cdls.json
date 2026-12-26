@@ -1,3 +1,162 @@
 {
-  
+  "version": 2,
+  "title": "CDLS — Évolution",
+  "description": "Exemple d'arbre évolutif. Le contenu se modifie depuis ce fichier.",
+  "start": {
+    "name": "La première cellule",
+    "description": "Une étincelle de vie dans l'immensité.",
+    "icon": "🫧",
+    "clickPower": 1
+  },
+  "tree": {
+    "width": 1000,
+    "height": 620
+  },
+  "nodes": [
+    {
+      "id": "bacterie",
+      "name": "Premières Bactéries",
+      "type": "upgrade",
+      "category": "Cellule",
+      "description": "La base de la vie.",
+      "icon": "🧬",
+      "x": 150,
+      "y": 290,
+      "requires": [],
+      "baseCost": 15,
+      "costGrowth": 2,
+      "baseProduction": 1,
+      "lore": "Les premiers microbes arrivent."
+    },
+    {
+      "id": "photosynthesis",
+      "name": "Photosynthèse",
+      "type": "upgrade",
+      "category": "Cellule",
+      "description": "La lumière est convertie en énergie.",
+      "icon": "☀️",
+      "x": 350,
+      "y": 155,
+      "requires": [
+        "membrane"
+      ],
+      "cost": 45,
+      "effect": {
+        "target": "creature",
+        "creatureId": "algae",
+        "value": 25
+      },
+      "lore": "La lumière nourrit désormais la vie."
+    },
+    {
+      "id": "colony",
+      "name": "Vie en colonie",
+      "type": "upgrade",
+      "category": "Cellule",
+      "description": "Les cellules s'associent et se spécialisent.",
+      "icon": "🫧",
+      "x": 350,
+      "y": 425,
+      "requires": [
+        "membrane"
+      ],
+      "cost": 55,
+      "effect": {
+        "target": "click",
+        "value": 100
+      },
+      "lore": "La coopération ouvre de nouvelles possibilités."
+    },
+    {
+      "id": "algae",
+      "name": "Algue primitive",
+      "type": "creature",
+      "category": "Créatures",
+      "description": "Un organisme photosynthétique qui produit lentement de l'énergie.",
+      "icon": "🌿",
+      "x": 550,
+      "y": 155,
+      "requires": [
+        "photosynthesis"
+      ],
+      "baseCost": 100,
+      "costGrowth": 1.16,
+      "baseProduction": 2,
+      "lore": "Les premiers organismes autonomes apparaissent."
+    },
+    {
+      "id": "microbe",
+      "name": "Micro-organisme prédateur",
+      "type": "creature",
+      "category": "Créatures",
+      "description": "Un organisme qui tire son énergie d'autres formes de vie.",
+      "icon": "🦠",
+      "x": 550,
+      "y": 425,
+      "requires": [
+        "colony"
+      ],
+      "baseCost": 140,
+      "costGrowth": 1.17,
+      "baseProduction": 3.5,
+      "lore": "La compétition biologique commence."
+    },
+    {
+      "id": "fish",
+      "name": "Poisson primitif",
+      "type": "creature",
+      "category": "Créatures",
+      "description": "Un nageur qui explore les océans primordiaux.",
+      "icon": "🐟",
+      "x": 770,
+      "y": 290,
+      "requires": [
+        "algae",
+        "microbe"
+      ],
+      "baseCost": 500,
+      "costGrowth": 1.19,
+      "baseProduction": 12,
+      "lore": "La vie se diversifie dans les océans."
+    },
+    {
+      "id": "eyes",
+      "name": "Organes visuels",
+      "type": "upgrade",
+      "category": "Adaptations",
+      "description": "La perception de la lumière améliore les réactions.",
+      "icon": "👁️",
+      "x": 770,
+      "y": 80,
+      "requires": [
+        "fish"
+      ],
+      "cost": 1200,
+      "effect": {
+        "target": "click",
+        "value": 200
+      },
+      "lore": "Voir devient un avantage évolutif."
+    },
+    {
+      "id": "limbs",
+      "name": "Membres articulés",
+      "type": "upgrade",
+      "category": "Adaptations",
+      "description": "De nouvelles structures facilitent les déplacements.",
+      "icon": "🦴",
+      "x": 930,
+      "y": 290,
+      "requires": [
+        "fish"
+      ],
+      "cost": 2200,
+      "effect": {
+        "target": "creature",
+        "creatureId": "fish",
+        "value": 50
+      },
+      "lore": "Le mouvement devient plus précis."
+    }
+  ]
 }
