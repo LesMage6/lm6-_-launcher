@@ -58,7 +58,7 @@
       "x": 350,
       "y": 425,
       "requires": [
-        "cellule"
+        "bacterie"
       ],
       "cost": 55,
       "effect": {
@@ -68,7 +68,7 @@
       "lore": "La coopération ouvre de nouvelles possibilités."
     },
     {
-      "id": "lignéesAnaérobies",
+      "id": "algae",
       "name": "Algue primitive",
       "type": "creature",
       "category": "Créatures",
@@ -77,7 +77,7 @@
       "x": 550,
       "y": 155,
       "requires": [
-        "photosynthesis"
+        "lignéesAnaérobies"
       ],
       "baseCost": 100,
       "costGrowth": 1.16,
