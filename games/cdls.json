@@ -141,6 +141,43 @@
       "lore": "La végétation commence à transformer les continents."
     },
     {
+      "id": "pollen",
+      "name": "Pollen",
+      "type": "upgrade",
+      "category": "Végétaux",
+      "description": "Le pollen rend possible la reproduction.",
+      "icon": "🌼",
+      "x": 1030,
+      "y": 80,
+      "requires": ["plantes_terrestres"],
+      "cost": 1000,
+      "effect": {
+        "target": "creature",
+        "creatureId": "plantes_terrestres",
+        "value": 25
+      },
+      "lore": "Le pollen devient important."
+    },
+    
+    {
+      "id": "abeille",
+      "name": "Abeille",
+      "type": "upgrade",
+      "category": "Insectes",
+      "description": "Aide la reproduction des fleurs.",
+      "icon": "🐝",
+      "x": 1030,
+      "y": 100,
+      "requires": ["insectes", "pollen"],
+      "cost": 1800,
+      "effect": {
+        "target": "creature",
+        "creatureId": "plantes_terrestres",
+        "value": 50
+      },
+      "lore": "Aide la reproduction des plantes."
+    },
+    {
       "id": "arbres",
       "name": "Premiers arbres",
       "type": "creature",
